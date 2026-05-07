@@ -1,0 +1,29 @@
+def load_dictionary():
+    return {
+        "apple",
+        "banana",
+        "computer",
+        "science",
+        "python",
+        "weather",
+        "algorithm",
+        "project"
+    }
+
+
+dictionary = load_dictionary()
+
+text = input("Enter text: ").lower().split()
+
+misspelled = []
+
+for word in text:
+    if word not in dictionary:
+        misspelled.append(word)
+
+if misspelled:
+    print("\nMisspelled words:")
+    for word in misspelled:
+        print("-", word)
+else:
+    print("\nNo misspelled words found.")
